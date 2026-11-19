@@ -159,7 +159,7 @@ employment-related ownership questions, trademarks, sensitive source data, or
 jurisdiction-specific constraints, obtain professional legal review.
 
 <details>
-<summary><strong>Русский</strong></summary>
+<summary>Русский</summary>
 
 # Политика лицензирования репозиториев
 
@@ -226,7 +226,7 @@ upstream-лицензий.
 </details>
 
 <details>
-<summary><strong>Українська</strong></summary>
+<summary>Українська</summary>
 
 # Політика ліцензування репозиторіїв
 
